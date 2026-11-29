@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 11,
+  "revision": 12,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Halfway There",
+          "caption": "You said paws on the floor. We can discuss the rest.",
+          "alt": "Bailey rests his rear on the couch with his front paws on the floor.",
+          "date": "2026-11-29",
+          "image": "comics/68be547c70ca4c12204f4c9f17875c794eb5f2f18eab1af078b249a8ef1adb1c.webp",
+          "branded": true
+        },
         {
           "title": "Express Mail",
           "caption": "First-class mail gets one bark. Everything else gets the full speech.",
@@ -67,6 +75,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Price Check",
+          "caption": "It used to be a houseplant. Now it pays half the rent.",
+          "alt": "A cashier scans a potted plant that reaches for its wallet.",
+          "date": "2026-11-29",
+          "image": "comics/686715a269dc292c743d770d03eefa863a585df1e08b007e579c1a5d67fc98fe.webp",
+          "branded": true
+        },
+        {
           "title": "Permanent Collection",
           "caption": "We haven't vacuumed that one since it got a grant.",
           "alt": "A vacuum cleaner approaches a dust bunny protected by museum ropes.",
@@ -126,6 +142,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Thesaurus Rex",
+          "caption": "What do you call a dinosaur with a big vocabulary? A thesaurus.",
+          "alt": "One friend holds a dinosaur figurine next to a book.",
+          "date": "2026-11-29",
+          "image": "comics/1f0c799e1fc940382ac7cd2000d704780edaa2b51470ff4dd98688e1bb2315ba.webp",
+          "branded": true
+        },
         {
           "title": "Biggest Fan",
           "caption": "That thing is my biggest fan. It follows me around in circles.",
