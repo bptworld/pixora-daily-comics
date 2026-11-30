@@ -1,10 +1,10 @@
-# Pixora Daily Comics Privacy Policy
+# The Daily Comic Privacy Policy
 
 Effective November 23, 2026
 
 ## Who this applies to
 
-PixoraHQ publishes Pixora Daily Comics. This policy covers the Android app and its browser preview. For privacy questions or requests, email info@pixorahq.com.
+PixoraHQ publishes The Daily Comic. This policy covers the Android app and its browser preview. For privacy questions or requests, email info@pixorahq.com.
 
 ## Comic delivery
 

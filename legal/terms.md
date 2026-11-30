@@ -1,4 +1,4 @@
-# Pixora Daily Comics Terms of Use
+# The Daily Comic Terms of Use
 
 Effective November 23, 2026
 
