@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 13,
+  "revision": 14,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Special Delivery",
+          "caption": "Morgan brought the box. Whatever was in it is your problem.",
+          "alt": "Bailey studies an empty cardboard box delivered by Morgan.",
+          "date": "2026-12-01",
+          "image": "comics/d9710578ae934c74dad1ab0b459d9aa08ad0cff69f219113a0780f61dbe34220.webp",
+          "branded": true
+        },
         {
           "title": "Fair Trade",
           "caption": "I'll trade you the ball for a treat. The slobber's free.",
@@ -83,6 +91,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Night Shift",
+          "caption": "My shadow stays late. I'm pretty sure it's after my job.",
+          "alt": "A separate shadow sips coffee beneath a streetlamp.",
+          "date": "2026-12-01",
+          "image": "comics/ae982d944b0888bd9ff9387fcdc8c16e5150c92380c7b704ea0f70db6bceece7.webp",
+          "branded": true
+        },
+        {
           "title": "Large Print",
           "caption": "I asked for large print. They gave me a large book.",
           "alt": "A librarian hands over an oversized book next to a cart full of tiny books.",
@@ -158,6 +174,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Wheel Good",
+          "caption": "My cheese has an exercise bike. It's trying to get shredded.",
+          "alt": "One friend holds a cheese wheel next to a stationary bike.",
+          "date": "2026-12-01",
+          "image": "comics/6356901854d3d7e658d9084c38922935779c1eadd293dd56165331c9bd8952aa.webp",
+          "branded": true
+        },
         {
           "title": "School Rules",
           "caption": "I asked the fish if they liked school. They said they were in one.",
