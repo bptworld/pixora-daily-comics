@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 14,
+  "revision": 15,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Terms by Weight",
+          "caption": "Your scale is set to grams. I'd like to negotiate in ounces.",
+          "alt": "Bailey presses a kitchen scale button beside the treat jar.",
+          "date": "2026-12-03",
+          "image": "comics/dfe3b9868019abc524d6aa40a2c8ff0e9235471eb8c8358cbe6532724ad5630e.webp",
+          "branded": true
+        },
         {
           "title": "Special Delivery",
           "caption": "Morgan brought the box. Whatever was in it is your problem.",
@@ -91,6 +99,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Local Service",
+          "caption": "The fish asked for a route around the bowl. The city made it a loop.",
+          "alt": "A bus driver approaches a fishbowl with a miniature bus stop.",
+          "date": "2026-12-03",
+          "image": "comics/af51ab1907e62953e6069274cacfa39fa9a124f046d5d729dc4de7d44b963c26.webp",
+          "branded": true
+        },
+        {
           "title": "Night Shift",
           "caption": "My shadow stays late. I'm pretty sure it's after my job.",
           "alt": "A separate shadow sips coffee beneath a streetlamp.",
@@ -174,6 +190,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Sole Purpose",
+          "caption": "I planted my old shoe. I'm hoping to grow a pair.",
+          "alt": "The friends plant an old shoe in the garden.",
+          "date": "2026-12-03",
+          "image": "comics/3cb7e7689054064538ea8b5d2943123db7dcfac65e3f72bb6415df58fe21f85b.webp",
+          "branded": true
+        },
         {
           "title": "Wheel Good",
           "caption": "My cheese has an exercise bike. It's trying to get shredded.",
