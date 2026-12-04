@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 15,
+  "revision": 16,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Lost and Found",
+          "caption": "I found all the missing socks. I'm keeping them warm.",
+          "alt": "Bailey curls up in a laundry basket while his owner holds a sock.",
+          "date": "2026-12-04",
+          "image": "comics/c9011c564ae86c4ca52d960e81dac8a6b72fddfe86cd7916c593d1b7276a473f.webp",
+          "branded": true
+        },
         {
           "title": "Terms by Weight",
           "caption": "Your scale is set to grams. I'd like to negotiate in ounces.",
@@ -99,6 +107,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Vacation Days",
+          "caption": "I take my vacation in the top drawer now.",
+          "alt": "An office worker discovers a miniature beach inside a desk drawer.",
+          "date": "2026-12-04",
+          "image": "comics/5ff89de50c2db8c6491b5a5778f0fa62d56773bae3b97fc991bd99ba9c136112.webp",
+          "branded": true
+        },
+        {
           "title": "Local Service",
           "caption": "The fish asked for a route around the bowl. The city made it a loop.",
           "alt": "A bus driver approaches a fishbowl with a miniature bus stop.",
@@ -190,6 +206,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Catch of the Day",
+          "caption": "I tried to make a catch with my breakfast. Now the eggs are scrambled.",
+          "alt": "One friend tries to catch a fried egg in a baseball glove.",
+          "date": "2026-12-04",
+          "image": "comics/09a7a01f8726a08da5dba3b234b7053e43ae9a88f4f82994b4dabdd57ee4f96f.webp",
+          "branded": true
+        },
         {
           "title": "Sole Purpose",
           "caption": "I planted my old shoe. I'm hoping to grow a pair.",
