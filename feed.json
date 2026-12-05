@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 16,
+  "revision": 17,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Reserved Seating",
+          "caption": "I put my blanket down first. Check the reservation.",
+          "alt": "Beagle spreads little blanket on forbidden couch, owner points at dog bed",
+          "date": "2026-12-05",
+          "image": "comics/ef7898da64d0ad54807723ff8a83ec1fd6dbc87856d25e76d3cf80e7291e35d8.webp",
+          "branded": true
+        },
         {
           "title": "Lost and Found",
           "caption": "I found all the missing socks. I'm keeping them warm.",
@@ -107,6 +115,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Crosswalk",
+          "caption": "They made the fast lane optional. The turtles voted against it.",
+          "alt": "Pedestrians wait for three turtles at a city crosswalk; one turtle wears a tiny vest",
+          "date": "2026-12-05",
+          "image": "comics/b76f3e6f7a1cf918584be02b9d803c77a553e73788c73bea34d1cc1c08204aea.webp",
+          "branded": true
+        },
+        {
           "title": "Vacation Days",
           "caption": "I take my vacation in the top drawer now.",
           "alt": "An office worker discovers a miniature beach inside a desk drawer.",
@@ -206,6 +222,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Bread Line",
+          "caption": "I bought a bread knife. It cuts to the crust of the problem.",
+          "alt": "One friend uses bread knife on big loaf at counter, other unimpressed",
+          "date": "2026-12-05",
+          "image": "comics/96ba57f3a5937a95942e35c8c1791cf554ee3061f4c813f821a4825a88225ce6.webp",
+          "branded": true
+        },
         {
           "title": "Catch of the Day",
           "caption": "I tried to make a catch with my breakfast. Now the eggs are scrambled.",
