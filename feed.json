@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 17,
+  "revision": 18,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Return Address",
+          "caption": "Return to sender is what I do with all my toys.",
+          "alt": "Bailey drops chewed squeaky toy in open package held by Morgan at doorstep",
+          "date": "2026-12-06",
+          "image": "comics/3d982842a5b2118807e2fe2922e3963e8db26abfba9477839aa95fcc168e9be4.webp",
+          "branded": true
+        },
         {
           "title": "Reserved Seating",
           "caption": "I put my blanket down first. Check the reservation.",
@@ -115,6 +123,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Work From Home",
+          "caption": "The commute is shorter, but the hallway still charges a toll.",
+          "alt": "An office worker at a tiny toll booth in their own hallway, slippers and coffee",
+          "date": "2026-12-06",
+          "image": "comics/2484fd9b9c6fec41f7ea4aa22e1dceb160cdb7f912729959f7ea096e72cb8ce2.webp",
+          "branded": true
+        },
+        {
           "title": "Crosswalk",
           "caption": "They made the fast lane optional. The turtles voted against it.",
           "alt": "Pedestrians wait for three turtles at a city crosswalk; one turtle wears a tiny vest",
@@ -222,6 +238,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Keyboard Shortcut",
+          "caption": "I took the keys off my keyboard. Now I can't get into my computer.",
+          "alt": "One friend holds a handful of keyboard keys, other looks at nearly bare keyboard",
+          "date": "2026-12-06",
+          "image": "comics/6397f2eff5e012b84dc3c0658d0b8d590e3d2eb5302142980dd8198eeac9b64e.webp",
+          "branded": true
+        },
         {
           "title": "Bread Line",
           "caption": "I bought a bread knife. It cuts to the crust of the problem.",
