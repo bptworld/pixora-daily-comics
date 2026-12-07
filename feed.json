@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 18,
+  "revision": 19,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Volume Discount",
+          "caption": "If you buy treats in bulk, I should get them in bulk.",
+          "alt": "Huge warehouse jar of treats at kitchen table, Bailey pleading",
+          "date": "2026-12-07",
+          "image": "comics/f8acda3591757ec9729f4f2de75685382dd2df376e5a7a96a49a6da769004227.webp",
+          "branded": true
+        },
         {
           "title": "Return Address",
           "caption": "Return to sender is what I do with all my toys.",
@@ -123,6 +131,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Noise Complaint",
+          "caption": "The neighbors say my wind chimes are too loud. They live in the wind.",
+          "alt": "A couple of little clouds ring a doorbell beside wind chimes, homeowner answers",
+          "date": "2026-12-07",
+          "image": "comics/5529d097b9bba243b4dc3b7f4fd66ee9a283236cad908429294f3df32b9a64ca.webp",
+          "branded": true
+        },
+        {
           "title": "Work From Home",
           "caption": "The commute is shorter, but the hallway still charges a toll.",
           "alt": "An office worker at a tiny toll booth in their own hallway, slippers and coffee",
@@ -238,6 +254,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Cold Storage",
+          "caption": "I put my money in the freezer. I'm saving cold hard cash.",
+          "alt": "Orange-shirted friend holds a banknote near open freezer, other watches",
+          "date": "2026-12-07",
+          "image": "comics/cf5ba4c866b3bfc1b2e6a95de68f0c4b63cc2e61facbae77ccadcf519329af1f.webp",
+          "branded": true
+        },
         {
           "title": "Keyboard Shortcut",
           "caption": "I took the keys off my keyboard. Now I can't get into my computer.",
