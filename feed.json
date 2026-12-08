@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 19,
+  "revision": 20,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "The Cushion",
+          "caption": "I thought the rule was about the couch. This is a cushion.",
+          "alt": "Single sofa cushion on floor with Bailey lounging, bare couch and owner behind",
+          "date": "2026-12-08",
+          "image": "comics/59ab294c6d698ad1e50e0d92e64a87205c47359a51ff611a86c1b414327a575c.webp",
+          "branded": true
+        },
         {
           "title": "Volume Discount",
           "caption": "If you buy treats in bulk, I should get them in bulk.",
@@ -131,6 +139,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Take a Number",
+          "caption": "My dentist said to take a seat. The seats are taking numbers too.",
+          "alt": "Waiting-room chairs queue at a ticket dispenser behind a standing patient",
+          "date": "2026-12-08",
+          "image": "comics/1c1fdeb3c19d576eabfac1ccf8ba2d26e6a68049cf0b254e536af17152c7ca8b.webp",
+          "branded": true
+        },
+        {
           "title": "Noise Complaint",
           "caption": "The neighbors say my wind chimes are too loud. They live in the wind.",
           "alt": "A couple of little clouds ring a doorbell beside wind chimes, homeowner answers",
@@ -254,6 +270,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Traffic Report",
+          "caption": "I bought a model train. It still runs behind my schedule.",
+          "alt": "Two friends look at model train running past tiny station",
+          "date": "2026-12-08",
+          "image": "comics/2de95915323e4ec92f2a2a317cbb6860df35c2e0eb9026862f18f02f63a2756d.webp",
+          "branded": true
+        },
         {
           "title": "Cold Storage",
           "caption": "I put my money in the freezer. I'm saving cold hard cash.",
