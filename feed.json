@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 20,
+  "revision": 21,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Certified Mail",
+          "caption": "I'll sign for it. My signature usually has a muddy paw in it.",
+          "alt": "Carrier Morgan holds clipboard outside, Bailey presents muddy paw near welcome mat",
+          "date": "2026-12-09",
+          "image": "comics/71e83a9cb2d3a912d986c69bbaef304ff9a694f0ee0e3a0ca3ee05888b21c42f.webp",
+          "branded": true
+        },
         {
           "title": "The Cushion",
           "caption": "I thought the rule was about the couch. This is a cushion.",
@@ -139,6 +147,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "The Spare Room",
+          "caption": "We found a draft. It brought all its furniture.",
+          "alt": "Wind blows a tiny sofa through an open window while people look on",
+          "date": "2026-12-09",
+          "image": "comics/1a2c5e25e263f5d6a3641f951dd1ea9ec131b5662f1ec7bfde9d7f6c87ed53a6.webp",
+          "branded": true
+        },
+        {
           "title": "Take a Number",
           "caption": "My dentist said to take a seat. The seats are taking numbers too.",
           "alt": "Waiting-room chairs queue at a ticket dispenser behind a standing patient",
@@ -270,6 +286,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Weight for It",
+          "caption": "My dumbbells don't know what they weigh. I guess that's why they're dumb.",
+          "alt": "One friend holds a dumbbell in gym, other shrugs",
+          "date": "2026-12-09",
+          "image": "comics/34cadb59da141a3f8c8b0cd889398623da3ae1146d0c66bb9fc8988b2ac93736.webp",
+          "branded": true
+        },
         {
           "title": "Traffic Report",
           "caption": "I bought a model train. It still runs behind my schedule.",
