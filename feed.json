@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 21,
+  "revision": 22,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Chewable Currency",
+          "caption": "We could skip the paperwork and settle in biscuits.",
+          "alt": "Bailey seated across kitchen table from owner with pile of blank papers and one biscuit",
+          "date": "2026-12-10",
+          "image": "comics/2698c740274582e5410b36151f9b6f6382fdff62191d78f6123d0066d29aa94c.webp",
+          "branded": true
+        },
         {
           "title": "Certified Mail",
           "caption": "I'll sign for it. My signature usually has a muddy paw in it.",
@@ -147,6 +155,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Local Produce",
+          "caption": "This carrot grew up three shelves over.",
+          "alt": "A grocery clerk presents a carrot with baby carrots in a photo frame, customer watches",
+          "date": "2026-12-10",
+          "image": "comics/3c6807e090aa9b296f15269d5bbba35ede24a44521cd8f22cbccd6893eded5bb.webp",
+          "branded": true
+        },
+        {
           "title": "The Spare Room",
           "caption": "We found a draft. It brought all its furniture.",
           "alt": "Wind blows a tiny sofa through an open window while people look on",
@@ -286,6 +302,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "On the House",
+          "caption": "They said the first drink was on the house. Took me twenty minutes to get up here.",
+          "alt": "One friend holds a drink on a low roof while other looks up from ladder",
+          "date": "2026-12-10",
+          "image": "comics/7c294d34def9c7b2e31bc3893885cefc5b276b0093c22851b9b32f4ede679e02.webp",
+          "branded": true
+        },
         {
           "title": "Weight for It",
           "caption": "My dumbbells don't know what they weigh. I guess that's why they're dumb.",
