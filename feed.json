@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 22,
+  "revision": 23,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Couch Patrol",
+          "caption": "I'm just doing a perimeter check. The cushions are my perimeter.",
+          "alt": "Bailey walks along sofa backrest as owner watches",
+          "date": "2026-12-11",
+          "image": "comics/44d7830dc523062dabb95c0357a04a92bea17029406a758b2bd9605b8fe4572e.webp",
+          "branded": true
+        },
         {
           "title": "Chewable Currency",
           "caption": "We could skip the paperwork and settle in biscuits.",
@@ -155,6 +163,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Short Commute",
+          "caption": "We put the coffee shop on wheels. Now it follows the morning crowd.",
+          "alt": "Mobile coffee counter with tiny wheels rolls behind commuters",
+          "date": "2026-12-11",
+          "image": "comics/3c49c2de847de6d168ddb3fa7ec3535e2b097edbdb0fe1a42764c7c58873e790.webp",
+          "branded": true
+        },
+        {
           "title": "Local Produce",
           "caption": "This carrot grew up three shelves over.",
           "alt": "A grocery clerk presents a carrot with baby carrots in a photo frame, customer watches",
@@ -302,6 +318,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "The Break Room",
+          "caption": "I bought a puzzle with one piece missing. I've got my work cut out for me.",
+          "alt": "Two men inspect mostly complete jigsaw puzzle with one gap on table",
+          "date": "2026-12-11",
+          "image": "comics/5da8766ad3197d79d305efc26ffe14f3158d22aebb66b86ce749f21dd53fe383.webp",
+          "branded": true
+        },
         {
           "title": "On the House",
           "caption": "They said the first drink was on the house. Took me twenty minutes to get up here.",
