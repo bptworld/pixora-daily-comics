@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 23,
+  "revision": 24,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Mail Slot",
+          "caption": "I used to bark at the mail. Now it comes through the door under its own power.",
+          "alt": "Bailey eyes letter just poking through a mail slot",
+          "date": "2026-12-12",
+          "image": "comics/cce564d8dfd096e61b713a1744d05fc94a94a534f2a4e3843a3b8a685797e4e5.webp",
+          "branded": true
+        },
         {
           "title": "Couch Patrol",
           "caption": "I'm just doing a perimeter check. The cushions are my perimeter.",
@@ -163,6 +171,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Off the Clock",
+          "caption": "We stopped paying overtime. The clock stopped at five in protest.",
+          "alt": "A wall clock with folded cartoon arms refuses to move, manager looking up",
+          "date": "2026-12-12",
+          "image": "comics/a2ea6477efbe62d8e3aa7a7829834341c8b1299f88597821ee5b39044ae1cc60.webp",
+          "branded": true
+        },
+        {
           "title": "Short Commute",
           "caption": "We put the coffee shop on wheels. Now it follows the morning crowd.",
           "alt": "Mobile coffee counter with tiny wheels rolls behind commuters",
@@ -318,6 +334,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Short Circuit",
+          "caption": "I bought the shortest extension cord I could find. It doesn't go far.",
+          "alt": "Friend holds a very short extension cord between disconnected wall outlet and appliance",
+          "date": "2026-12-12",
+          "image": "comics/432b58948323a022744a0d1d3f73e1edb2bf20f4070a869b2d2d0493dda40a11.webp",
+          "branded": true
+        },
         {
           "title": "The Break Room",
           "caption": "I bought a puzzle with one piece missing. I've got my work cut out for me.",
