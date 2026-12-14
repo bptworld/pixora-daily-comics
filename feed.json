@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 24,
+  "revision": 25,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "The Fine Print",
+          "caption": "It says one treat per serving. Who decided I was done serving?",
+          "alt": "Bailey squints at unmarked treat bag beside owner and empty bowl",
+          "date": "2026-12-13",
+          "image": "comics/47c2b775f489b3ab646afeab49f0f20079f9435ef7ec374869748cdff1e24979.webp",
+          "branded": true
+        },
         {
           "title": "Mail Slot",
           "caption": "I used to bark at the mail. Now it comes through the door under its own power.",
@@ -171,6 +179,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Carpool",
+          "caption": "We said the carpool needed more swimmers. This is what we got.",
+          "alt": "Office workers in swim caps stand next to a sedan with a pool ladder",
+          "date": "2026-12-13",
+          "image": "comics/7bb74a7bc99210746f746398c805148484434d30e5cbe2d25218a880d7a13064.webp",
+          "branded": true
+        },
+        {
           "title": "Off the Clock",
           "caption": "We stopped paying overtime. The clock stopped at five in protest.",
           "alt": "A wall clock with folded cartoon arms refuses to move, manager looking up",
@@ -334,6 +350,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Shelf Life",
+          "caption": "I built shelves for my books. Now they've got a whole new shelf life.",
+          "alt": "One friend puts books onto newly installed shelves, partner holding tools",
+          "date": "2026-12-13",
+          "image": "comics/8ba9959d98c7a14e43a6b9272132b0c45bd68762d8da6c844185e507bce75b87.webp",
+          "branded": true
+        },
         {
           "title": "Short Circuit",
           "caption": "I bought the shortest extension cord I could find. It doesn't go far.",
