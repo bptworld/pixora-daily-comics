@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 25,
+  "revision": 26,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Remote Access",
+          "caption": "I'll give you the remote when you give me the couch.",
+          "alt": "Bailey guards television remote with one paw on sofa, owner reaching",
+          "date": "2026-12-14",
+          "image": "comics/c657f4a65e7d345e94c51688047869a5e0ed1e3c33ee7f195dde82483b3b469d.webp",
+          "branded": true
+        },
         {
           "title": "The Fine Print",
           "caption": "It says one treat per serving. Who decided I was done serving?",
@@ -179,6 +187,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Return Policy",
+          "caption": "I returned the boomerang. Apparently it already returned itself.",
+          "alt": "A customer and clerk look at two boomerangs on a store counter",
+          "date": "2026-12-14",
+          "image": "comics/02531df17fa3c79ba8f5c80c95ef43ffecc2660685d68adef71a01bc628fe8ca.webp",
+          "branded": true
+        },
+        {
           "title": "Carpool",
           "caption": "We said the carpool needed more swimmers. This is what we got.",
           "alt": "Office workers in swim caps stand next to a sedan with a pool ladder",
@@ -351,6 +367,14 @@
       "title": "Dudesplaining",
       "issues": [
         {
+          "title": "Paddle Faster",
+          "caption": "I told my kayak to pick up the pace. It said that was my end of the deal.",
+          "alt": "One friend sits in kayak holding paddle, second stands at muddy shore",
+          "date": "2026-12-14",
+          "image": "comics/c0ea6ab33fe8e431724d439ac4852892c2f1f98bfe4dc0e6080ce8759f2047a5.webp",
+          "branded": true
+        },
+        {
           "title": "Shelf Life",
           "caption": "I built shelves for my books. Now they've got a whole new shelf life.",
           "alt": "One friend puts books onto newly installed shelves, partner holding tools",
@@ -516,6 +540,20 @@
           "caption": "I threw my watch out the window. I wanted to see time fly.",
           "alt": "At a diner counter, an orange-shirted man holds up a giant blue watch while his unimpressed friend sets down a cup of coffee.",
           "image": "comics/ee5e21a46a01894aeaea140f717fc647460d77022373fffdd7098667112d4124.webp",
+          "branded": true
+        }
+      ]
+    },
+    {
+      "id": "hitch-happens",
+      "title": "Hitch Happens",
+      "issues": [
+        {
+          "title": "The Scariest Campsite",
+          "caption": "We tell our daughter scary stories about bears. The bears are on season two of a true-crime podcast about us.",
+          "alt": "Dad, Mom, and their daughter roast marshmallows by their camper while a worried bear tells two cubs a story by another fire.",
+          "date": "2026-12-14",
+          "image": "comics/e01a58cb4a4ffb1564aab60674ccffcf9319c6c0d5138aacc650e895585d6791.webp",
           "branded": true
         }
       ]
