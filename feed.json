@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 26,
+  "revision": 27,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Clean Record",
+          "caption": "I rolled in the mud so your clean floor could have a before photo.",
+          "alt": "Muddy Bailey stands at clean kitchen threshold, owner with mop",
+          "date": "2026-12-15",
+          "image": "comics/0451a817582d0724fe078c6b9f93b4c73dcbb65d59879a4c9399725716bba5dc.webp",
+          "branded": true
+        },
         {
           "title": "Remote Access",
           "caption": "I'll give you the remote when you give me the couch.",
@@ -187,6 +195,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Small Talk",
+          "caption": "I told it we could talk about the weather. It brought slides.",
+          "alt": "A small rain cloud gives a projector presentation to two bored people",
+          "date": "2026-12-15",
+          "image": "comics/339ef17170eb6c605e84058dfb5f4152188088fba72a5b6c895f51f997cf6097.webp",
+          "branded": true
+        },
+        {
           "title": "Return Policy",
           "caption": "I returned the boomerang. Apparently it already returned itself.",
           "alt": "A customer and clerk look at two boomerangs on a store counter",
@@ -366,6 +382,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Squeeze Play",
+          "caption": "I bought a lemon squeezer. The lemons are feeling pressured.",
+          "alt": "Two friends at counter, one squeezing a lemon over a glass",
+          "date": "2026-12-15",
+          "image": "comics/7d9afc7ccc6d613518cb889736459fb0934eff89fbefd1c49d356fe9678c1f15.webp",
+          "branded": true
+        },
         {
           "title": "Paddle Faster",
           "caption": "I told my kayak to pick up the pace. It said that was my end of the deal.",
@@ -548,6 +572,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Level With Me",
+          "caption": "Dad says we're level. I respect his right to be wrong, especially when breakfast slides toward me.",
+          "alt": "Inside the little camper, the dinette is comically slanted ONE way. A neat stack of pancakes has slid intact to the edge beside Mom, who has her fork ready. Dad studies a spirit level, daughter grins. No words.",
+          "date": "2026-12-15",
+          "image": "comics/706c93d432e8a520313ea95882fc4e4ed454deb73736871cf767cc77e4c7aeac.webp",
+          "branded": true
+        },
         {
           "title": "The Scariest Campsite",
           "caption": "We tell our daughter scary stories about bears. The bears are on season two of a true-crime podcast about us.",
