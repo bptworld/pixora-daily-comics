@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 27,
+  "revision": 28,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Priority Delivery",
+          "caption": "It's a big envelope, Morgan. I'll need a bigger bark.",
+          "alt": "Morgan holds oversized envelope while beagle looks up at front steps",
+          "date": "2026-12-16",
+          "image": "comics/d0a72ede8cee6eb44ea4e3fbc5d2bddf357a560fe6bb19d56ead1a290c391f50.webp",
+          "branded": true
+        },
         {
           "title": "Clean Record",
           "caption": "I rolled in the mud so your clean floor could have a before photo.",
@@ -195,6 +203,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Fresh Paint",
+          "caption": "The sign used to say wet paint. The paint dried and kept the sign.",
+          "alt": "A paint drip carries a blank sandwich board beside a wall with a fresh stripe",
+          "date": "2026-12-16",
+          "image": "comics/6bc71968489027f6bb4ead12f9684258e04e395511ead9c13a04780c99534490.webp",
+          "branded": true
+        },
+        {
           "title": "Small Talk",
           "caption": "I told it we could talk about the weather. It brought slides.",
           "alt": "A small rain cloud gives a projector presentation to two bored people",
@@ -382,6 +398,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Dry Humor",
+          "caption": "I told my towel a joke. It said it was too dry.",
+          "alt": "Friend holds a folded bath towel, another leans in doorway",
+          "date": "2026-12-16",
+          "image": "comics/759b4f45dda35163019afb1b59a577d7ffa46500f838ae9061099641c5b071dc.webp",
+          "branded": true
+        },
         {
           "title": "Squeeze Play",
           "caption": "I bought a lemon squeezer. The lemons are feeling pressured.",
@@ -572,6 +596,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "The Spotter",
+          "caption": "The campground charges by the site. By that logic, Dad just parked us in a three-bedroom.",
+          "alt": "Dad stands by the tow car with an embarrassed smile, its little cream-and-teal camper safely stopped crooked across three side-by-side campsite entrances, with three separate picnic tables clearly visible. Mom points back to their site with a patient open hand. Daughter watches amused. Wide view.",
+          "date": "2026-12-16",
+          "image": "comics/2d3f98f3d012c5ddf3a9b935db395046079de315a8e8e8fac02dc082aa647747.webp",
+          "branded": true
+        },
         {
           "title": "Level With Me",
           "caption": "Dad says we're level. I respect his right to be wrong, especially when breakfast slides toward me.",
