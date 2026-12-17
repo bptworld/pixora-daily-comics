@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 28,
+  "revision": 29,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Paid Break",
+          "caption": "I'm taking my break. The biscuit can keep working.",
+          "alt": "Bailey lies beside dog training hurdle with owner holding biscuit",
+          "date": "2026-12-17",
+          "image": "comics/d08ccbf2a3ce22e7a320b333da1852d11b0c634bead46c89a31b8cc9dff994ba.webp",
+          "branded": true
+        },
         {
           "title": "Priority Delivery",
           "caption": "It's a big envelope, Morgan. I'll need a bigger bark.",
@@ -203,6 +211,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Garden Variety",
+          "caption": "I planted three varieties of peas. They formed a committee.",
+          "alt": "Three pea pods gather round a miniature table in a garden plot, gardener watches",
+          "date": "2026-12-17",
+          "image": "comics/dd0acc8c06291669db90df442292b158aa2ef061e27b61c76ea4ab8807d35815.webp",
+          "branded": true
+        },
+        {
           "title": "Fresh Paint",
           "caption": "The sign used to say wet paint. The paint dried and kept the sign.",
           "alt": "A paint drip carries a blank sandwich board beside a wall with a fresh stripe",
@@ -398,6 +414,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Sock Exchange",
+          "caption": "I put my savings in socks. Now I've got a diversified footfolio.",
+          "alt": "Friend fans out several colorful socks on laundry-room table",
+          "date": "2026-12-17",
+          "image": "comics/909e7f0646cddea9b15df42fd8a73f0fcfde613892ac2cf215d3eb6a1eeac456.webp",
+          "branded": true
+        },
         {
           "title": "Dry Humor",
           "caption": "I told my towel a joke. It said it was too dry.",
@@ -596,6 +620,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Solar Power",
+          "caption": "Dad's solar charger works great under ideal conditions. So does Dad.",
+          "alt": "Dad proudly adjusts a portable solar panel outside the camper under a single huge dark cloud. Daughter holds up a blank dead phone, skeptical, while Mom brings Dad a raincoat. No letters or words.",
+          "date": "2026-12-17",
+          "image": "comics/11531479d37f12940aa1b3cbf7aa4f35d43fd0621ce862bd05674beb774587b1.webp",
+          "branded": true
+        },
         {
           "title": "The Spotter",
           "caption": "The campground charges by the site. By that logic, Dad just parked us in a three-bedroom.",
