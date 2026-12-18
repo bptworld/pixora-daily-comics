@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 29,
+  "revision": 30,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Stolen Base",
+          "caption": "I fetched the ball. The garden hose came with it.",
+          "alt": "Bailey brings tennis ball trapped in a coiled garden hose back to owner",
+          "date": "2026-12-18",
+          "image": "comics/385b214e2d78edcb4e96018815037c0a1d12e9578032d46c967cd68e9abfcaab.webp",
+          "branded": true
+        },
         {
           "title": "Paid Break",
           "caption": "I'm taking my break. The biscuit can keep working.",
@@ -211,6 +219,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Quiet Hours",
+          "caption": "At ten the furniture has to keep it down. The squeaky chair is on thin ice.",
+          "alt": "Man in robe shushes a squeaky rocking chair in a moonlit living room",
+          "date": "2026-12-18",
+          "image": "comics/917d00d0fa7fd5e770791654fba544ba8158cfcf201327b5fe8405a48305ea0b.webp",
+          "branded": true
+        },
+        {
           "title": "Garden Variety",
           "caption": "I planted three varieties of peas. They formed a committee.",
           "alt": "Three pea pods gather round a miniature table in a garden plot, gardener watches",
@@ -414,6 +430,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Batter Up",
+          "caption": "The pancake stuck to the ceiling. I call that a high stack.",
+          "alt": "One friend holds spatula and pan, both look up at pancake on ceiling",
+          "date": "2026-12-18",
+          "image": "comics/338c8570e61066d4f8d2e76d3e44798e8cae07881b07d020114c6dd63792fbf6.webp",
+          "branded": true
+        },
         {
           "title": "Sock Exchange",
           "caption": "I put my savings in socks. Now I've got a diversified footfolio.",
@@ -620,6 +644,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Quiet Hours",
+          "caption": "Dad opens the chip bag slowly out of respect for quiet hours. Now the whole campground has time to hate him.",
+          "alt": "Night. Dad sheepishly opens one crinkly bag of chips using two fingers, concentrating on being quiet, in the doorway of the camper. Mom and daughter peer out in pajamas; a raccoon and a Black woman in the next campsite look toward the loud tiny crinkle. No text or sound effects.",
+          "date": "2026-12-18",
+          "image": "comics/78f94ef8d4d6ad764c4f5045fa446b925010008d62409711bf7bf7e25c75be47.webp",
+          "branded": true
+        },
         {
           "title": "Solar Power",
           "caption": "Dad's solar charger works great under ideal conditions. So does Dad.",
