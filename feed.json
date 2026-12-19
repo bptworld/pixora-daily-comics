@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 30,
+  "revision": 31,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Management Change",
+          "caption": "You can keep the couch. I've moved into your chair.",
+          "alt": "Beagle curls up in armchair, owner stands with cup of coffee",
+          "date": "2026-12-19",
+          "image": "comics/31cb8c37e1374880ad2765d3560da0ec8bd4d6c29d24a402140e1a000ec0c4d2.webp",
+          "branded": true
+        },
         {
           "title": "Stolen Base",
           "caption": "I fetched the ball. The garden hose came with it.",
@@ -219,6 +227,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "The Takeout Window",
+          "caption": "Our takeout window is popular. Getting it back is the hard part.",
+          "alt": "Customers carrying a detached window frame from a restaurant, clerk waves",
+          "date": "2026-12-19",
+          "image": "comics/c98a595ca930e7da17aad37b689b58c3dbcb2a9237da8a3be6d04f7d7824cba7.webp",
+          "branded": true
+        },
+        {
           "title": "Quiet Hours",
           "caption": "At ten the furniture has to keep it down. The squeaky chair is on thin ice.",
           "alt": "Man in robe shushes a squeaky rocking chair in a moonlit living room",
@@ -430,6 +446,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Fog of War",
+          "caption": "I got in an argument with a fog machine. We couldn't see eye to eye.",
+          "alt": "The men peer at a fog machine filling their garage with clouds",
+          "date": "2026-12-19",
+          "image": "comics/1d6ad966ade486799cfbed0ea614a53cb163dd610edc329b0870eed3b9664b5a.webp",
+          "branded": true
+        },
         {
           "title": "Batter Up",
           "caption": "The pancake stuck to the ceiling. I call that a high stack.",
@@ -644,6 +668,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Built-In Breeze",
+          "caption": "Dad says the awning has a lifetime warranty. The wind says that's between us and the manufacturer.",
+          "alt": "The camper’s loose green awning sails away like a kite in a gust above the empty camp chairs. Dad still holds the crank and looks up. Mom holds her hair and daughter grabs a runaway hat; silly, no danger.",
+          "date": "2026-12-19",
+          "image": "comics/f5e47ae257e59644d4d7218bf35b8037e06844a1e54bae9867898d81b72d8d35.webp",
+          "branded": true
+        },
         {
           "title": "Quiet Hours",
           "caption": "Dad opens the chip bag slowly out of respect for quiet hours. Now the whole campground has time to hate him.",
