@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 31,
+  "revision": 32,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Bulk Mail",
+          "caption": "Is that all junk mail? I have a whole basket of junk toys to send back.",
+          "alt": "Morgan delivers a stack of flyers while Bailey sits beside overflowing toy basket",
+          "date": "2026-12-20",
+          "image": "comics/cfa4fc1af0c42292a06ebf14fbd99c4d3aa817c8bbc9f992aa7bbe1e17a0637b.webp",
+          "branded": true
+        },
         {
           "title": "Management Change",
           "caption": "You can keep the couch. I've moved into your chair.",
@@ -227,6 +235,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Open House",
+          "caption": "The house is open. It gets like this when it's nervous.",
+          "alt": "A house spreads its walls outward like open doors, realtor presents it",
+          "date": "2026-12-20",
+          "image": "comics/7a1b4dcdcacce53626bff3e737699daf32d6007ce58a20fdad455ac5bc34c1b1.webp",
+          "branded": true
+        },
+        {
           "title": "The Takeout Window",
           "caption": "Our takeout window is popular. Getting it back is the hard part.",
           "alt": "Customers carrying a detached window frame from a restaurant, clerk waves",
@@ -446,6 +462,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Nice Catch",
+          "caption": "I caught a fish with a bad attitude. It gave me nothing but lip.",
+          "alt": "Friend holds fishing line with fish protruding lips, other looks unimpressed",
+          "date": "2026-12-20",
+          "image": "comics/2fabd13b62777ea70cb4d0db2f9a07d852eab5a56798d2cc441a98d4982bc3a1.webp",
+          "branded": true
+        },
         {
           "title": "Fog of War",
           "caption": "I got in an argument with a fog machine. We couldn't see eye to eye.",
@@ -668,6 +692,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Full Hookups",
+          "caption": "The neighbors asked to borrow an outlet. Apparently they're opening a coworking space.",
+          "alt": "Mom and the daughter trace one long orange extension cord from their small teal camper to a friendly East Asian couple next door powering a comically big stack of small gadgets, an electric kettle and a string of lamps. Dad holds the single wall plug and looks puzzled. No wording.",
+          "date": "2026-12-20",
+          "image": "comics/76a9a0e2b3a34372b91fec1b0e1cd6ececc27852da0f68bcd39fed529947b995.webp",
+          "branded": true
+        },
         {
           "title": "Built-In Breeze",
           "caption": "Dad says the awning has a lifetime warranty. The wind says that's between us and the manufacturer.",
