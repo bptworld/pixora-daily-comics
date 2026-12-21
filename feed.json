@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 32,
+  "revision": 33,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Bath Forecast",
+          "caption": "I could smell the bath from the yard. I'd like to stay in the yard.",
+          "alt": "Bailey peers around bathroom door, owner holds towel beside tub",
+          "date": "2026-12-21",
+          "image": "comics/d26e82bb21a7c8534e157659f34dbc70021335bfa057acd0b40a75a6657c3b0e.webp",
+          "branded": true
+        },
         {
           "title": "Bulk Mail",
           "caption": "Is that all junk mail? I have a whole basket of junk toys to send back.",
@@ -235,6 +243,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Weatherproof",
+          "caption": "The umbrella works great. The rain just waits until I'm done.",
+          "alt": "Person holds closed umbrella while a little cloud hovers expectantly",
+          "date": "2026-12-21",
+          "image": "comics/31a748f9f94d044f9383b7503a03191799588bd5df03605f3f9c7c95712e5d88.webp",
+          "branded": true
+        },
+        {
           "title": "Open House",
           "caption": "The house is open. It gets like this when it's nervous.",
           "alt": "A house spreads its walls outward like open doors, realtor presents it",
@@ -462,6 +478,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Paper Trail",
+          "caption": "I got a paper shredder so I could get rid of my paper trail. Now I've got confetti.",
+          "alt": "Friend points to a pile of paper shreds spilling from shredder",
+          "date": "2026-12-21",
+          "image": "comics/8381117598c74cb7073cd7cb4d99309e0bf6f45bdea52c4412add1dade3a1686.webp",
+          "branded": true
+        },
         {
           "title": "Nice Catch",
           "caption": "I caught a fish with a bad attitude. It gave me nothing but lip.",
@@ -692,6 +716,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Honor System",
+          "caption": "The squirrel stole our granola and sold it back to us. Finally, somebody here understands campground pricing.",
+          "alt": "A mischievous squirrel behind a tiny stump counter displays stolen granola bars from the family picnic basket to a chipmunk and a bird. One paw held out toward the daughter as if asking for payment. Mom and Dad look on next to the small teal-and-cream camper. No sign or text.",
+          "date": "2026-12-21",
+          "image": "comics/cc1d77e179752001ecbd21d1c6e50d75ac0937195ec96f3c3755cf33aa625d48.webp",
+          "branded": true
+        },
         {
           "title": "Full Hookups",
           "caption": "The neighbors asked to borrow an outlet. Apparently they're opening a coworking space.",
