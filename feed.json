@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 33,
+  "revision": 34,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Price Match",
+          "caption": "The cat gets this many treats for doing nothing. I can match that.",
+          "alt": "Bailey and a lazy cat next to owner holding treats",
+          "date": "2026-12-22",
+          "image": "comics/0c3053a708f66040113461fc305230738f77668cf5fe914ede10d9607a65b536.webp",
+          "branded": true
+        },
         {
           "title": "Bath Forecast",
           "caption": "I could smell the bath from the yard. I'd like to stay in the yard.",
@@ -243,6 +251,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Extended Warranty",
+          "caption": "They covered everything except the part the cat sits on.",
+          "alt": "Cat sprawled atop new appliance while salesperson holds a tiny paper",
+          "date": "2026-12-22",
+          "image": "comics/28d86f77bf090ecd509d55664cc93072c90295e1d353a5acc35f7158580dc07d.webp",
+          "branded": true
+        },
+        {
           "title": "Weatherproof",
           "caption": "The umbrella works great. The rain just waits until I'm done.",
           "alt": "Person holds closed umbrella while a little cloud hovers expectantly",
@@ -478,6 +494,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Back Seat Driver",
+          "caption": "My chair keeps rolling away from work. It might be onto something.",
+          "alt": "One friend holds swiveling office chair rolling away from desk, other watches",
+          "date": "2026-12-22",
+          "image": "comics/9a86918ea95186e9899b27fece262d644ca445cd9a0dfa19e66636dc94252806.webp",
+          "branded": true
+        },
         {
           "title": "Paper Trail",
           "caption": "I got a paper shredder so I could get rid of my paper trail. Now I've got confetti.",
@@ -716,6 +740,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Lakeside Reception",
+          "caption": "The Wi-Fi is on vacation, too. Apparently the resort fee covers its drinks.",
+          "alt": "On a lake dock, Dad and the daughter hold phones in the air searching for signal. Mom points out a funny small anthropomorphic white Wi-Fi router relaxing on an inner tube just off the dock, with little sunglasses and its antennas visible. Their camper is among the trees.",
+          "date": "2026-12-22",
+          "image": "comics/d1264f9fab4deb65e7fb3fa2bb966bebe1870e5d7664754ab17dded888ad6721.webp",
+          "branded": true
+        },
         {
           "title": "Honor System",
           "caption": "The squirrel stole our granola and sold it back to us. Finally, somebody here understands campground pricing.",
