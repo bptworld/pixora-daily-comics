@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 34,
+  "revision": 35,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Couch Inspection",
+          "caption": "I'm checking for loose springs with my entire body.",
+          "alt": "Bailey belly up on the couch while owner shines flashlight at couch",
+          "date": "2026-12-23",
+          "image": "comics/55944d63be094d7ce50ec784d71d4833aaf0090c04dab4bbee7eb163539b861b.webp",
+          "branded": true
+        },
         {
           "title": "Price Match",
           "caption": "The cat gets this many treats for doing nothing. I can match that.",
@@ -251,6 +259,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Lost Minutes",
+          "caption": "They told me to retrace my steps. I found the whole Tuesday.",
+          "alt": "Worker retraces footprints through office, spots an abandoned calendar page",
+          "date": "2026-12-23",
+          "image": "comics/7b379fe086c7e805274d575178d5dce343d2dd81aaf6a3b4e9d0382175b68799.webp",
+          "branded": true
+        },
+        {
           "title": "Extended Warranty",
           "caption": "They covered everything except the part the cat sits on.",
           "alt": "Cat sprawled atop new appliance while salesperson holds a tiny paper",
@@ -494,6 +510,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Idle Hands",
+          "caption": "I got a hand mixer. Still had to do it myself.",
+          "alt": "One friend holds electric hand mixer in mixing bowl, other sits at counter",
+          "date": "2026-12-23",
+          "image": "comics/5cd23fdb78071c37e284fdcc13ccfc6df441d0dbdadcd5f8bc31e6d2933e4178.webp",
+          "branded": true
+        },
         {
           "title": "Back Seat Driver",
           "caption": "My chair keeps rolling away from work. It might be onto something.",
@@ -740,6 +764,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "The Essentials",
+          "caption": "Dad buckled in the coffee maker. For once, I agree with him about which family member is essential.",
+          "alt": "A clever side-on view into the open front passenger door of the towing car. A small coffee maker is visibly strapped securely in the passenger seat with the shoulder seatbelt. Dad proud. Mom looks at her own pile of camping supplies with amusement. Daughter stands beside the small camper and grins.",
+          "date": "2026-12-23",
+          "image": "comics/64a4fba1f775e90e41d6d73634f7f0c184d7b4a43dffc633bda568b6e7871600.webp",
+          "branded": true
+        },
         {
           "title": "Lakeside Reception",
           "caption": "The Wi-Fi is on vacation, too. Apparently the resort fee covers its drinks.",
