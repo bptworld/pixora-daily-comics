@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 35,
+  "revision": 36,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "The Tip",
+          "caption": "Tell Morgan I left a tip. The good end is the one I didn't chew.",
+          "alt": "Morgan reaches for an envelope on mat beside a partly chewed dog biscuit",
+          "date": "2026-12-24",
+          "image": "comics/fa70f5f191b6c689b1ebd7963c4db4b9022714fdadf57f96530e8006fdd4a7bd.webp",
+          "branded": true
+        },
         {
           "title": "Couch Inspection",
           "caption": "I'm checking for loose springs with my entire body.",
@@ -259,6 +267,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Wrong Floor",
+          "caption": "It's an express elevator. We're still waiting for it to finish explaining.",
+          "alt": "An elevator talks animatedly with animated mouth, commuters standing by doors",
+          "date": "2026-12-24",
+          "image": "comics/84deddce273951b372307e8bfd38ff82788b168b6c94326e7003ecba99fbf922.webp",
+          "branded": true
+        },
+        {
           "title": "Lost Minutes",
           "caption": "They told me to retrace my steps. I found the whole Tuesday.",
           "alt": "Worker retraces footprints through office, spots an abandoned calendar page",
@@ -510,6 +526,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Bug Report",
+          "caption": "There's a bug in my computer. I caught it trying to use the mouse.",
+          "alt": "Orange-shirted friend points at small beetle crawling on computer mouse, other leans over",
+          "date": "2026-12-24",
+          "image": "comics/cf87ff052fcda41b08ad39eb0f7e158eade978d3e28564e693667fd2808f6287.webp",
+          "branded": true
+        },
         {
           "title": "Idle Hands",
           "caption": "I got a hand mixer. Still had to do it myself.",
@@ -764,6 +788,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Firewood Receipt",
+          "caption": "For twelve dollars, I assumed the firewood would at least have the decency to be dry.",
+          "alt": "Dad kneels by a smoking bundle of damp firewood with no flames, Mom studies a receipt that is blank on screen, daughter calmly opens an umbrella over the wood.",
+          "date": "2026-12-24",
+          "image": "comics/91b031c30fb25996a143e81e9caf5dcd173dac07589906a702cac84fad89a95c.webp",
+          "branded": true
+        },
         {
           "title": "The Essentials",
           "caption": "Dad buckled in the coffee maker. For once, I agree with him about which family member is essential.",
