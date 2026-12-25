@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 36,
+  "revision": 37,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Ground Rules",
+          "caption": "You said four paws on the floor. You didn't say whose.",
+          "alt": "Bailey lounges on the couch with four loose toy paws arranged on the rug.",
+          "date": "2026-12-25",
+          "image": "comics/c51134421272498035b183fe6d1e43283004c6263b8654f3a6e9d5ec6ccd215a.webp",
+          "branded": true
+        },
         {
           "title": "The Tip",
           "caption": "Tell Morgan I left a tip. The good end is the one I didn't chew.",
@@ -267,6 +275,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Forecast With Attitude",
+          "caption": "There's a sixty percent chance it's personal.",
+          "alt": "A Black woman watches a tiny rain cloud soak only her desk in a sunny office.",
+          "date": "2026-12-25",
+          "image": "comics/594d303b7a61a12cb7515e719402994a23dcc794aeb7bf7508d01b438d2e51e9.webp",
+          "branded": true
+        },
+        {
           "title": "Wrong Floor",
           "caption": "It's an express elevator. We're still waiting for it to finish explaining.",
           "alt": "An elevator talks animatedly with animated mouth, commuters standing by doors",
@@ -526,6 +542,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Paper Thin",
+          "caption": "The library said I could keep the book until I was finished with it. The glue says we're just getting started.",
+          "alt": "An orange-shirted sandy-haired white man holds a book stuck to his palm while a Black man in a royal-blue cap stares.",
+          "date": "2026-12-25",
+          "image": "comics/0c7f000ae8ff2604e34a83895a2b92031ee3f2a9e1fba2b693f424c447e09526.webp",
+          "branded": true
+        },
         {
           "title": "Bug Report",
           "caption": "There's a bug in my computer. I caught it trying to use the mouse.",
@@ -788,6 +812,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "The Scenic Route",
+          "caption": "Dad picked the scenic route. We’ve had an excellent view of the back of this tractor since breakfast.",
+          "alt": "From the roadside show the family's car towing their small camper at walking speed behind a slow old tractor on a grassy two-lane road; through the car windows Dad smiles tightly, Mom and daughter look bored. Wide readable composition.",
+          "date": "2026-12-25",
+          "image": "comics/35b59b2188de2634ee22c05d4c149b2f65dcb22319ddb45a1e480ae86c4ca8a2.webp",
+          "branded": true
+        },
         {
           "title": "Firewood Receipt",
           "caption": "For twelve dollars, I assumed the firewood would at least have the decency to be dry.",
