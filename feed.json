@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 37,
+  "revision": 38,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Missed Delivery",
+          "caption": "Good. You can help me look for me.",
+          "alt": "Bailey greets a Black woman postal carrier beside a missing-dog flyer showing his face.",
+          "date": "2026-12-26",
+          "image": "comics/1d45513a477fa7a13764eda31ec25d9ff9375c2ba95aa7eed62b5ef5879f5e6c.webp",
+          "branded": true
+        },
         {
           "title": "Ground Rules",
           "caption": "You said four paws on the floor. You didn't say whose.",
@@ -275,6 +283,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Growth Opportunity",
+          "caption": "I asked for room to grow. They gave me a bigger pot.",
+          "alt": "An East Asian man sits in an oversized terracotta pot at a tiny office desk.",
+          "date": "2026-12-26",
+          "image": "comics/31471e930ab6412786035474e979ac0494edf49f3baf3c05d6046bfdbae62ea3.webp",
+          "branded": true
+        },
+        {
           "title": "Forecast With Attitude",
           "caption": "There's a sixty percent chance it's personal.",
           "alt": "A Black woman watches a tiny rain cloud soak only her desk in a sunny office.",
@@ -542,6 +558,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Screen Test",
+          "caption": "My window screen got promoted. It filters out the bugs and half my friends.",
+          "alt": "The orange-shirted man points at a screen door as an East Asian woman in a royal-blue cap peers with a deadpan look.",
+          "date": "2026-12-26",
+          "image": "comics/ed57fc7e9376ab11666d51e33ad058bc9b871b92baf0dc89f0345c300c849d07.webp",
+          "branded": true
+        },
         {
           "title": "Paper Thin",
           "caption": "The library said I could keep the book until I was finished with it. The glue says we're just getting started.",
@@ -812,6 +836,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Check-In",
+          "caption": "Check-in is at three. Apparently, the picnic table needs the whole morning to get ready.",
+          "alt": "The family stands at a gate looking toward a completely vacant site with an empty picnic table. A Black woman campground host holds a clipboard and points to a plain analog clock at the office window.",
+          "date": "2026-12-26",
+          "image": "comics/d64c1b7c50178d677cb9ac2f007022b3a832d1235a19492ad752245d898de0b7.webp",
+          "branded": true
+        },
         {
           "title": "The Scenic Route",
           "caption": "Dad picked the scenic route. We’ve had an excellent view of the back of this tractor since breakfast.",
