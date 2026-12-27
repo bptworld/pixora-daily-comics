@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 38,
+  "revision": 39,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Binding Agreement",
+          "caption": "I didn't eat the contract. I made it binding.",
+          "alt": "Bailey chews the corner of a contract as his caretaker holds a single treat.",
+          "date": "2026-12-27",
+          "image": "comics/095ad23ab43480430315f7135972fb3a5a068e2eee379cc11330ac8c41ca3ddb.webp",
+          "branded": true
+        },
         {
           "title": "Missed Delivery",
           "caption": "Good. You can help me look for me.",
@@ -283,6 +291,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Exit Interview",
+          "caption": "The revolving door said I wasn't ready to move on.",
+          "alt": "A Black man in a suit keeps looping in a crowded revolving door.",
+          "date": "2026-12-27",
+          "image": "comics/75a7cd660f209d13b965ddea4a57ebc39ff0b40f7904d7ba3a728d1144ed02cd.webp",
+          "branded": true
+        },
+        {
           "title": "Growth Opportunity",
           "caption": "I asked for room to grow. They gave me a bigger pot.",
           "alt": "An East Asian man sits in an oversized terracotta pot at a tiny office desk.",
@@ -558,6 +574,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "False Alarm",
+          "caption": "My smoke alarm and I are taking a break. It needs space every time I make toast.",
+          "alt": "The orange-shirted man holds burnt toast and a Black woman in a royal-blue cap opens a window.",
+          "date": "2026-12-27",
+          "image": "comics/05e86a6ee731a69b03a91dbc4314267f050c90c896a0b46f9d04920c7602d638.webp",
+          "branded": true
+        },
         {
           "title": "Screen Test",
           "caption": "My window screen got promoted. It filters out the bugs and half my friends.",
@@ -836,6 +860,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Fresh Water",
+          "caption": "Dad said we had plenty of water. He was right about the floor.",
+          "alt": "Inside the camper, Dad crouches with a wrench beside a modest puddle from the kitchen sink. Their daughter in rain boots stands in the puddle; Mom holds an armful of towels.",
+          "date": "2026-12-27",
+          "image": "comics/b308423e169442b2a42b3cad4a39074cc460c3d9c7e679aefd1947d68e7c5e66.webp",
+          "branded": true
+        },
         {
           "title": "Check-In",
           "caption": "Check-in is at three. Apparently, the picnic table needs the whole morning to get ready.",
