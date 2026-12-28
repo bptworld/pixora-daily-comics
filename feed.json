@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 39,
+  "revision": 40,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Paw Print",
+          "caption": "I put down your paw as a reference.",
+          "alt": "Bailey points to a job application as his caretaker notices a muddy paw print.",
+          "date": "2026-12-28",
+          "image": "comics/0382b14509fa14b736d9e1e9ad41fcd3673e3a44c5941abbee23634f177e479d.webp",
+          "branded": true
+        },
         {
           "title": "Binding Agreement",
           "caption": "I didn't eat the contract. I made it binding.",
@@ -291,6 +299,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Quiet Quitting",
+          "caption": "The kettle quit. It left a note and a warm apology.",
+          "alt": "A South Asian woman studies a kettle walking away from a lukewarm teacup.",
+          "date": "2026-12-28",
+          "image": "comics/2e80df0feb44b32c6c2a1fa5a0592ddd811872956f0de8a3a7bcc92e64131014.webp",
+          "branded": true
+        },
+        {
           "title": "Exit Interview",
           "caption": "The revolving door said I wasn't ready to move on.",
           "alt": "A Black man in a suit keeps looping in a crowded revolving door.",
@@ -574,6 +590,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Fine Print",
+          "caption": "The optician asked if I'd broken anything besides the glasses. I said, ‘My contact with reality.’",
+          "alt": "The orange-shirted man holds broken glasses while a South Asian man in a royal-blue cap examines the frames.",
+          "date": "2026-12-28",
+          "image": "comics/96ec04f74a4a3a889018688e2a21f188d10b98363e959df6b7d74611afb30d9e.webp",
+          "branded": true
+        },
         {
           "title": "False Alarm",
           "caption": "My smoke alarm and I are taking a break. It needs space every time I make toast.",
@@ -860,6 +884,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Camp Shower",
+          "caption": "The shower takes quarters. Judging by the water temperature, it invests them in ice.",
+          "alt": "At a public campground shower block, Mom is fully dressed in casual clothes outside the stall with a towel and a handful of coins; Dad also fully clothed holds open the door. An exaggerated tiny ice cube falls from the showerhead, daughter laughs.",
+          "date": "2026-12-28",
+          "image": "comics/6509c6e626aaa848bd9c04f6fa8a259fd5bede6ebca13cf4663502b5bce1d7c3.webp",
+          "branded": true
+        },
         {
           "title": "Fresh Water",
           "caption": "Dad said we had plenty of water. He was right about the floor.",
