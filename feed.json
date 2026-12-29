@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 40,
+  "revision": 41,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "At the Vet",
+          "caption": "I came for a second opinion. The first one said no snacks.",
+          "alt": "An East Asian woman veterinarian examines Bailey as his caretaker waits beside him.",
+          "date": "2026-12-29",
+          "image": "comics/8fe71d793ce191a31a63d1c2a81b5ab4dd457c51eb47366583cc73965423dcd5.webp",
+          "branded": true
+        },
         {
           "title": "Paw Print",
           "caption": "I put down your paw as a reference.",
@@ -299,6 +307,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "The Agreed Width",
+          "caption": "It looked bigger when the listing said hallway.",
+          "alt": "Two tenants, a Black woman and an East Asian woman, view a hallway barely wider than a shoebox.",
+          "date": "2026-12-29",
+          "image": "comics/da8edd9cea1f6cba9471a12628e0af22ddd2dc42f712cc19a13e1b6cdc691147.webp",
+          "branded": true
+        },
+        {
           "title": "Quiet Quitting",
           "caption": "The kettle quit. It left a note and a warm apology.",
           "alt": "A South Asian woman studies a kettle walking away from a lukewarm teacup.",
@@ -590,6 +606,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Low Battery",
+          "caption": "I put a battery in my suggestion box. It's the first positive feedback I've had all year.",
+          "alt": "The orange-shirted man raises a giant battery as an East Asian man in a royal-blue cap looks on.",
+          "date": "2026-12-29",
+          "image": "comics/a37c2d9ed8c6943a5949818d251e08113280c473b4d792428f32ff17217433fd.webp",
+          "branded": true
+        },
         {
           "title": "Fine Print",
           "caption": "The optician asked if I'd broken anything besides the glasses. I said, ‘My contact with reality.’",
@@ -884,6 +908,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Site Map",
+          "caption": "The map says the restroom is a short walk. It’s amazing what fits into the word ‘short.’",
+          "alt": "At night the family stands by their camper. Daughter holds a flashlight and Mom unfolds a campground map that unwinds for many feet across the ground; a small distant restroom is visible atop a steep path.",
+          "date": "2026-12-29",
+          "image": "comics/bb2f706d489d4609142b033cb64508ca58fbb02293e0109120eaa29c98b28435.webp",
+          "branded": true
+        },
         {
           "title": "Camp Shower",
           "caption": "The shower takes quarters. Judging by the water temperature, it invests them in ice.",
