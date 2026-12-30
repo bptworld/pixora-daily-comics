@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 41,
+  "revision": 42,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Guest Cushion",
+          "caption": "It's not the couch. It's a very small guest room.",
+          "alt": "Bailey sits on a couch cushion relocated to the rug, with a tiny guest-room door attached.",
+          "date": "2026-12-30",
+          "image": "comics/55a0eca9e4068e33fc9cab780157602e60dc6978fa554c77ae303cdabb18b299.webp",
+          "branded": true
+        },
         {
           "title": "At the Vet",
           "caption": "I came for a second opinion. The first one said no snacks.",
@@ -307,6 +315,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Out of Office",
+          "caption": "The auto-reply went to the beach. I'm covering for it.",
+          "alt": "An East Asian woman works at a desk beside a tiny computer sunbathing on a tropical beach.",
+          "date": "2026-12-30",
+          "image": "comics/5766119312c73d234f148d004db43c6be930a16be46ff0735349a0496498d382.webp",
+          "branded": true
+        },
+        {
           "title": "The Agreed Width",
           "caption": "It looked bigger when the listing said hallway.",
           "alt": "Two tenants, a Black woman and an East Asian woman, view a hallway barely wider than a shoebox.",
@@ -606,6 +622,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Time Off",
+          "caption": "I put my alarm clock in the freezer. I wanted to wake up at a cooler time.",
+          "alt": "The orange-shirted man holds a frosty alarm clock as a Black man in a royal-blue cap looks at the open freezer.",
+          "date": "2026-12-30",
+          "image": "comics/713d0793c26ecb531da82b551d08faa39624bfad761cff62475e0c3dc79c151d.webp",
+          "branded": true
+        },
         {
           "title": "Low Battery",
           "caption": "I put a battery in my suggestion box. It's the first positive feedback I've had all year.",
@@ -908,6 +932,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Nature Sounds",
+          "caption": "The booking promised the sounds of nature. Apparently, nature owns a generator and starts it at six.",
+          "alt": "At dawn a friendly older East Asian neighbor tends a small portable generator beside his campsite, with visible vibration lines only. Across the way, the family looks out of their camper with sleepy eyes and mugs.",
+          "date": "2026-12-30",
+          "image": "comics/4a3fb03b2f88c7ad8d25744e5c54abfe2bdaacb3326b9076cbca37ea548e6795.webp",
+          "branded": true
+        },
         {
           "title": "Site Map",
           "caption": "The map says the restroom is a short walk. It’s amazing what fits into the word ‘short.’",
