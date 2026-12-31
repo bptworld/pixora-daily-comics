@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 42,
+  "revision": 43,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Parcel Inspection",
+          "caption": "You can leave the box. I'll sign for the tape.",
+          "alt": "Bailey grabs the trailing packing tape as a South Asian man delivery carrier offers a cardboard box.",
+          "date": "2026-12-31",
+          "image": "comics/bae0deca3a6156d57f76e99af4ca6b39f3e9e06eea95185b91698227514abcff.webp",
+          "branded": true
+        },
         {
           "title": "Guest Cushion",
           "caption": "It's not the couch. It's a very small guest room.",
@@ -315,6 +323,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Rush Service",
+          "caption": "The tortoise said next-day delivery was a state of mind.",
+          "alt": "A Black man waits for a tortoise with a parcel on its shell.",
+          "date": "2026-12-31",
+          "image": "comics/7887e4b9580ecf18d9708420f95f08f74ef1cb680583dc28aad8adc01c4dc96e.webp",
+          "branded": true
+        },
+        {
           "title": "Out of Office",
           "caption": "The auto-reply went to the beach. I'm covering for it.",
           "alt": "An East Asian woman works at a desk beside a tiny computer sunbathing on a tropical beach.",
@@ -622,6 +638,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Final Trim",
+          "caption": "I asked for a haircut like the picture. He took a little off the frame.",
+          "alt": "The orange-shirted man sits in a barber chair while a Black woman in a royal-blue cap holds a picture frame with a corner trimmed off.",
+          "date": "2026-12-31",
+          "image": "comics/3494e59cc2ab67c496018c33bfd9ae29e5de5f6b36d874a65cbafa703920474a.webp",
+          "branded": true
+        },
         {
           "title": "Time Off",
           "caption": "I put my alarm clock in the freezer. I wanted to wake up at a cooler time.",
@@ -932,6 +956,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Outdoor Dining",
+          "caption": "We ate outside for the atmosphere. The mosquitoes gave us five stars and ordered seconds.",
+          "alt": "Family at an outdoor picnic table, all wearing ordinary clothes, protecting food and swatting a small cartoon swarm of mosquitoes. Mom holds a spatula like a fan and the daughter watches in amused disbelief.",
+          "date": "2026-12-31",
+          "image": "comics/3249f136b19babd290c1c6c7b144eb114f855d964662990fe80036c86c8f78ac.webp",
+          "branded": true
+        },
         {
           "title": "Nature Sounds",
           "caption": "The booking promised the sounds of nature. Apparently, nature owns a generator and starts it at six.",
