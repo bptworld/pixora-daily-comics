@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 43,
+  "revision": 44,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Counter Offer",
+          "caption": "What if we count the crumbs as a payment plan?",
+          "alt": "Bailey looks hopefully at scattered treat crumbs while his caretaker holds the treat jar.",
+          "date": "2027-01-01",
+          "image": "comics/923a6bd555d7c99c8b47f06b836c07c4a309c8d01afa4c1e4b7bb637e3004c06.webp",
+          "branded": true
+        },
         {
           "title": "Parcel Inspection",
           "caption": "You can leave the box. I'll sign for the tape.",
@@ -323,6 +331,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Stretch Goal",
+          "caption": "We hit our stretch goal. Now the meeting is two feet longer.",
+          "alt": "A South Asian man and Black woman watch a meeting table stretch like elastic.",
+          "date": "2027-01-01",
+          "image": "comics/b3715e04ad8a26b29bfb7e02f36903f75c5fa8c8a6a55b100c6def3184f3d10d.webp",
+          "branded": true
+        },
+        {
           "title": "Rush Service",
           "caption": "The tortoise said next-day delivery was a state of mind.",
           "alt": "A Black man waits for a tortoise with a parcel on its shell.",
@@ -638,6 +654,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "Chain of Command",
+          "caption": "They made me manager of the bike shop. My first order was better chain of command.",
+          "alt": "The orange-shirted man kneels by a bike chain with a South Asian woman in a royal-blue cap watching.",
+          "date": "2027-01-01",
+          "image": "comics/b4a4c134046e3ddeeab586a0e0742733bed6e8ab0f8bc562b7af05584f99ff0b.webp",
+          "branded": true
+        },
         {
           "title": "Final Trim",
           "caption": "I asked for a haircut like the picture. He took a little off the frame.",
@@ -956,6 +980,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Assembly Required",
+          "caption": "Dad said the screen house would take five minutes. That was two chapters and a full dinner ago.",
+          "alt": "Dad is holding a tangled bundle of tent poles beside a half-built mesh screen shelter, Mom is eating dinner at the picnic table, daughter has finished one book and turned to another. The little camper is parked nearby.",
+          "date": "2027-01-01",
+          "image": "comics/c33d70cfc1f7e209ab1967e0eabdcbcdde4f88638aaaa127ba457700e4d035d8.webp",
+          "branded": true
+        },
         {
           "title": "Outdoor Dining",
           "caption": "We ate outside for the atmosphere. The mosquitoes gave us five stars and ordered seconds.",
