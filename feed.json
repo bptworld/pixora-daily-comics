@@ -1,11 +1,19 @@
 {
   "schema": 1,
-  "revision": 44,
+  "revision": 45,
   "series": [
     {
       "id": "bailey",
       "title": "Adventures of Beagle Bailey",
       "issues": [
+        {
+          "title": "Wet Paint",
+          "caption": "They asked for a second coat. I wore it home.",
+          "alt": "Bailey wears a streak of brick-red paint beside his caretaker and a Black man painting a fence.",
+          "date": "2027-01-02",
+          "image": "comics/744c8c4f6e959447b04654fa18f827b615300882101397baea441eb4b22cdc4c.webp",
+          "branded": true
+        },
         {
           "title": "Counter Offer",
           "caption": "What if we count the crumbs as a payment plan?",
@@ -331,6 +339,14 @@
       "title": "Almost Normal-ish",
       "issues": [
         {
+          "title": "Personal Space",
+          "caption": "My therapist suggested boundaries. The office gave me a moat.",
+          "alt": "An East Asian man works at a desk surrounded by a little moat and drawbridge.",
+          "date": "2027-01-02",
+          "image": "comics/573f3bd862ea198618dbd9f920dca0cc6799ae58375ec93eed8647e6d1df9d28.webp",
+          "branded": true
+        },
+        {
           "title": "Stretch Goal",
           "caption": "We hit our stretch goal. Now the meeting is two feet longer.",
           "alt": "A South Asian man and Black woman watch a meeting table stretch like elastic.",
@@ -654,6 +670,14 @@
       "id": "dudesplaining",
       "title": "Dudesplaining",
       "issues": [
+        {
+          "title": "The Handle",
+          "caption": "I bought a handleless door. It's been an open question ever since.",
+          "alt": "The orange-shirted man tries a door with no handle while a Black man in a royal-blue cap holds the loose handle.",
+          "date": "2027-01-02",
+          "image": "comics/fe17478ab710cda91e4319dd3d2d5132eeb69d60b20dca873f1a619db645d406.webp",
+          "branded": true
+        },
         {
           "title": "Chain of Command",
           "caption": "They made me manager of the bike shop. My first order was better chain of command.",
@@ -980,6 +1004,14 @@
       "id": "hitch-happens",
       "title": "Hitch Happens",
       "issues": [
+        {
+          "title": "Do Not Disturb",
+          "caption": "Dad wanted a lakefront site for the peace and quiet. The geese have asked him to keep it down.",
+          "alt": "Dad holds up a tiny fishing rod with a squeaky reel, looking guilty; several geese lounging by the lake glare at him. Daughter tries not to laugh; Mom reads calmly beside the camper.",
+          "date": "2027-01-02",
+          "image": "comics/99f235f3811fe60965960231e00ff3e15eddd5f94db0c1cbe047b5ab60617369.webp",
+          "branded": true
+        },
         {
           "title": "Assembly Required",
           "caption": "Dad said the screen house would take five minutes. That was two chapters and a full dinner ago.",
